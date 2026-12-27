@@ -9,4 +9,3 @@
 
 ---
 
-> **Note:** Make sure the link permission in Google Drive is set to **"Anyone with the link → Viewer"** so everyone can access the files.
